@@ -46,3 +46,8 @@ Then open `http://localhost:8000/`. Use a local web server rather than opening `
 The repository and its Git history are public. Do not commit confidential drafts, private contact details, internal notes, credentials, tokens or private event links. Only use approved images and profile information.
 
 See [SECURITY.md](SECURITY.md) for a short overview of the safeguards and operating responsibilities.
+
+
+## Brand system
+
+The public website uses the Office Impact editorial brand system: Paper `#F8F7F3`, Black `#202020`, Orange `#EF6845`, Stone `#D9D5CD`, and Slate `#70777C`. Typography is Playfair Display for display headings, DM Sans for body and interface text, and DM Mono for selected metadata. The primary navigation uses the standalone Oi mark; the full lockup is reserved for supporting placements. Supplied SVG brand artwork lives in `media/`. The public-page redesign preserves the existing static-site architecture, Supabase content source, dialogs, event calendar, and `/admin/` area.
