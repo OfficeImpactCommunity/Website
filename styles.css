@@ -1142,3 +1142,10 @@ body{background:var(--oi-paper);color:var(--oi-black);font-family:var(--oi-body)
  .whatsapp-panel__qr-frame{width:88px}.whatsapp-panel__copy h2{font-size:25px}.whatsapp-panel__script{font-size:18px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Restore the original Office Impact logo proportions. */
+.site-header .brand-logo{width:132px;height:auto;max-height:none;object-fit:contain;mix-blend-mode:normal}
+.footer .brand-logo--footer{width:168px;height:auto;max-height:none;object-fit:contain;mix-blend-mode:normal}
+.nav-transition__mark img{width:132px;height:auto;max-height:none;object-fit:contain;mix-blend-mode:normal}
+@media(max-width:640px){.site-header .brand-logo{width:112px}.nav-transition__mark img{width:112px}}
