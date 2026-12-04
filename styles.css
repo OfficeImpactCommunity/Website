@@ -1168,23 +1168,3 @@ body{background:var(--oi-paper);color:var(--oi-black);font-family:var(--oi-body)
   .site-header .brand-logo{width:140px}
   .footer .brand-logo--footer{width:184px}
 }
-
-
-/* Keep the original orange i-dot visible in the reversed footer logo. */
-.footer .brand--footer{
-  position:relative;
-}
-.footer .brand--footer::after{
-  content:"";
-  position:absolute;
-  width:12px;
-  height:12px;
-  left:67.8%;
-  top:13.2%;
-  border-radius:50%;
-  background:#EF6845;
-  pointer-events:none;
-}
-@media(max-width:640px){
-  .footer .brand--footer::after{width:11px;height:11px}
-}
