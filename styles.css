@@ -1159,7 +1159,7 @@ body{background:var(--oi-paper);color:var(--oi-black);font-family:var(--oi-body)
 .footer .brand-logo--footer{
   width:208px;
   max-width:100%;
-  filter:brightness(0) invert(1);
+  filter:none;
 }
 @media(max-width:980px){
   .site-header .brand-logo{width:156px}
