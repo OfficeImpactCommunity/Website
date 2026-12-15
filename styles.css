@@ -1170,7 +1170,7 @@ body{background:var(--oi-paper);color:var(--oi-black);font-family:var(--oi-body)
 }
 
 
-/* Mobile header refinement: compact brand and conventional hamburger */
+/* Plain mobile hamburger: three static horizontal lines */
 @media (max-width: 980px) {
   .site-header__inner { min-height: 76px; gap: 16px; }
   .header-join { display: none !important; }
@@ -1185,16 +1185,17 @@ body{background:var(--oi-paper);color:var(--oi-black);font-family:var(--oi-body)
     padding: 0;
     border: 0;
     background: transparent;
+    box-shadow: none;
   }
   .menu-button__icon {
     position: relative;
     display: block;
     width: 26px;
-    height: 18px;
+    height: 20px;
     border: 0;
     font-size: 0;
     line-height: 0;
-    transition: none;
+    background: none;
   }
   .menu-button__icon::before,
   .menu-button__icon::after,
@@ -1205,14 +1206,10 @@ body{background:var(--oi-paper);color:var(--oi-black);font-family:var(--oi-body)
     width: 100%;
     height: 2px;
     background: var(--oi-black, #242321);
-    transition: transform .2s ease, top .2s ease, opacity .2s ease;
   }
-  .menu-button__icon::before { top: 1px; }
-  .menu-button__icon > span { top: 8px; }
-  .menu-button__icon::after { top: 15px; }
-  .site-header.is-open .menu-button__icon::before { top: 8px; transform: rotate(45deg); }
-  .site-header.is-open .menu-button__icon > span { opacity: 0; }
-  .site-header.is-open .menu-button__icon::after { top: 8px; transform: rotate(-45deg); }
+  .menu-button__icon::before { top: 2px; }
+  .menu-button__icon > span { top: 9px; }
+  .menu-button__icon::after { top: 16px; }
   .site-header.is-open .main-nav { top: 76px; }
 }
 @media (max-width: 640px) {
